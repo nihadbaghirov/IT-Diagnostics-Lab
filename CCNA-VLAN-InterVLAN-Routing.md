@@ -16,7 +16,7 @@ The lab also verifies connectivity using ping tests and demonstrates how VLANs s
 
 ## 2. Network Topology
 
-![CCNA Enterprise network topology](images/vlan-intervlan/topology.png)
+![CCNA Enterprise network topology](vlan-intervlan/topology.png)
 
 *Figure 1. Packet Tracer network topology with three VLANs.*
 
@@ -60,13 +60,13 @@ The uploaded screenshots below show the IPv4 settings for PC2 through PC6. The i
 
 | PC2 | PC3 |
 |---|---|
-| ![PC2 IPv4 configuration](images/vlan-intervlan/pc2-ip-configuration.png) | ![PC3 IPv4 configuration](images/vlan-intervlan/pc3-ip-configuration.png) |
+| ![PC2 IPv4 configuration](vlan-intervlan/pc2-ip-configuration.png) | ![PC3 IPv4 configuration](vlan-intervlan/pc3-ip-configuration.png) |
 
 | PC4 | PC5 |
 |---|---|
-| ![PC4 IPv4 configuration](images/vlan-intervlan/pc4-ip-configuration.png) | ![PC5 IPv4 configuration](images/vlan-intervlan/pc5-ip-configuration.png) |
+| ![PC4 IPv4 configuration](vlan-intervlan/pc4-ip-configuration.png) | ![PC5 IPv4 configuration](vlan-intervlan/pc5-ip-configuration.png) |
 
-![PC6 IPv4 configuration](images/vlan-intervlan/pc6-ip-configuration.png)
+![PC6 IPv4 configuration](vlan-intervlan/pc6-ip-configuration.png)
 
 *Figures 2–6. IPv4 address, subnet mask, and default gateway verification on end devices.*
 
@@ -98,7 +98,7 @@ end
 
 All three router interfaces reached the `up/up` state after configuration.
 
-![Router R1 interface configuration](images/vlan-intervlan/router-interface-configuration.png)
+![Router R1 interface configuration](vlan-intervlan/router-interface-configuration.png)
 
 *Figure 7. R1 interface status and IPv4 address verification using `show ip interface brief`.*
 
@@ -131,7 +131,7 @@ Switch ports were assigned to their corresponding VLANs in access mode.
 show vlan brief
 ```
 
-![SW1 VLAN configuration](images/vlan-intervlan/switch-vlan-configuration.png)
+![SW1 VLAN configuration](vlan-intervlan/switch-vlan-configuration.png)
 
 *Figure 8. VLAN database and assigned switch ports verified using `show vlan brief`.*
 
@@ -143,9 +143,9 @@ The recorded tests showed successful replies to `10.0.0.130` and `10.0.0.65`. On
 
 ### Ping Test Evidence
 
-![Inter-VLAN ping test results — first capture](images/vlan-intervlan/ping-tests-01.png)
+![Inter-VLAN ping test results — first capture](vlan-intervlan/ping-tests-01.png)
 
-![Inter-VLAN ping test results — second capture](images/vlan-intervlan/ping-tests-02.png)
+![Inter-VLAN ping test results — second capture](vlan-intervlan/ping-tests-02.png)
 
 *Figures 9–10. Ping tests between hosts in different VLANs. The captures include successful replies and the recorded timeout to `10.0.0.189`.*
 
@@ -157,7 +157,7 @@ This demonstrates that each VLAN is a separate Layer 2 broadcast domain.
 
 The broadcast test is visible in the first ping evidence capture, where the broadcast address `10.0.0.63` is pinged from PC1. The screenshot shows responses from devices in the local VLAN.
 
-![Broadcast test from PC1](images/vlan-intervlan/ping-tests-01.png)
+![Broadcast test from PC1](vlan-intervlan/ping-tests-01.png)
 
 *Figure 11. Broadcast-address test for VLAN 10.*
 
